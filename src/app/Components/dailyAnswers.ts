@@ -490,6 +490,7 @@ export const hardcodedAnswers: Record<string, string> = {
     "2026-12-03": "Pryde",
     "2026-12-04": "Cara",
     "2026-12-05": "Hexel",
+    "2026-12-06": "Tserre",
 
 
 
